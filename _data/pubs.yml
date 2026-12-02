@@ -4838,20 +4838,20 @@
     last: Jones
   - first: Seth
     last: Sullivant
-  year: 2025
-  type: preprint
+  year: 2026
+  type: journal
   keywords:
   - identifiability
   - quartet-based
   - subnet-based
   - sequence-based
-  journal:
+  journal: Journal of Mathematical Biology
   volume:
   issue:
   pages:
-  note: "(2025). bioRxiv."
-  doi-identifier: 10.1101/2025.04.18.649493
-  doi-url: https://www.biorxiv.org/content/10.1101/2025.04.18.649493
+  note: Journal of Mathematical Biology, to appear. bioRxiv.
+  doi-identifier:
+  doi-url:
   preprint-server: bioRxiv
   preprint-identifier: 10.1101/2025.04.18.649493
   preprint-url: https://www.biorxiv.org/content/10.1101/2025.04.18.649493
@@ -4861,12 +4861,11 @@
     cases with two closely linked hybridization events, and shows that key large-scale
     features of any such network are always recoverable.
   bibtex: |
-    @misc{englander2025identifiability,
+    @article{englander2026identifiability,
       author = {Englander, Aviva K and Frohn, Martin and Gross, Elizabeth and Holtgrefe, Niels and van Iersel, Leo and Jones, Mark and Sullivant, Seth},
       title = {Identifiability of Phylogenetic Level-2 Networks under the {Jukes-Cantor} Model},
-      year={2025},
-      archivePrefix={bioRxiv},
-      eprint={10.1101/2025.04.18.649493}
+      journal = {Journal of Mathematical Biology},
+      year = {2026}
     }
   abstract: |-
     We investigate which evolutionary histories can potentially be reconstructed from sufficiently long DNA sequences by studying the identifiability of phylogenetic networks from sequence data generated under site independent models of molecular evolution. While previous work in the field has established the identifiability of phylogenetic trees and level-1 networks, networks with non-overlapping reticulation cycles, less is known about more complex network structures. In this work, we extend identifiability results to network classes that include pairs of tangled reticulations.
