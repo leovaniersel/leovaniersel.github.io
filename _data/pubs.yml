@@ -5426,12 +5426,12 @@
   - phylogenetic diversity
   - fixed-parameter tractability
   journal: IPEC 2026
-  volume:
+  volume: '398'
   issue:
-  pages:
-  note: arXiv.
-  doi-identifier:
-  doi-url:
+  pages: 4:1--4:18
+  note: IPEC 2026. LIPIcs 398:4 (2026). arXiv.
+  doi-identifier: 10.4230/LIPIcs.IPEC.2026.4
+  doi-url: https://doi.org/10.4230/LIPIcs.IPEC.2026.4
   preprint-server: arXiv
   preprint-identifier: '2604.27745'
   preprint-url: https://arxiv.org/abs/2604.27745
@@ -5441,14 +5441,23 @@
     simple tree, showing this can be done quickly for networks that are not too tangled
     but becomes computationally hard beyond a certain point.
   bibtex: |
-    @misc{iersel2026averagetree,
+    @InProceedings{vaniersel_et_al:LIPIcs.IPEC.2026.4,
       author = {van Iersel, Leo and Jones, Mark and Schestag, Jannik and Scornavacca, Celine and Weller, Mathias},
       title = {{Average-Tree Phylogenetic Diversity Parameterized by Scanwidth and Invisibility}},
+      booktitle = {21st International Symposium on Parameterized and Exact Computation (IPEC 2026)},
+      pages = {4:1--4:18},
+      series = {Leibniz International Proceedings in Informatics (LIPIcs)},
+      ISBN = {978-3-95977-456-7},
+      ISSN = {1868-8969},
       year = {2026},
-      archivePrefix = {arXiv},
-      eprint = {2604.27745},
-      doi = {10.48550/arXiv.2604.27745},
-      url = {https://doi.org/10.48550/arXiv.2604.27745}
+      volume = {398},
+      editor = {Korhonen, Tuukka and Lampis, Michael},
+      publisher = {Schloss Dagstuhl -- Leibniz-Zentrum für Informatik},
+      address = {Dagstuhl, Germany},
+      URL = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2026.4},
+      URN = {urn:nbn:de:0030-drops-281774},
+      doi = {10.4230/LIPIcs.IPEC.2026.4},
+      annote = {Keywords: phylogenetic diversity, phylogenetic networks, network phylogenetic diversity, algorithms, computational complexity}
     }
   abstract: We investigate parameterized algorithms for computing the average-tree
     phylogenetic diversity (APD) in rooted phylogenetic networks, studying the problem
