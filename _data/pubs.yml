@@ -5769,3 +5769,67 @@
       doi = {10.48550/arXiv.2610.07855},
       url = {https://doi.org/10.48550/arXiv.2610.07855}
     }
+- title: On the reliable inference of evolutionary histories without near reticulations
+  release-date: '2026-12-07'
+  authors:
+  - first: Niels
+    last: Holtgrefe
+  - first: Martin
+    last: Frohn
+  - first: Leo
+    tussenvoegsel: van
+    last: Iersel
+  - first: Steven
+    last: Kelk
+  year: 2026
+  type: preprint
+  keywords:
+  - identifiability
+  - quartet-based
+  - subnet-based
+  - sequence-based
+  journal:
+  volume:
+  issue:
+  pages:
+  note: "(2026). bioRxiv."
+  doi-identifier: 10.64898/2026.12.03.771203
+  doi-url: https://doi.org/10.64898/2026.12.03.771203
+  preprint-server: bioRxiv
+  preprint-identifier: 10.64898/2026.12.03.771203
+  preprint-url: https://www.biorxiv.org/content/10.64898/2026.12.03.771203
+  software-url:
+  summary: Shows that evolutionary histories containing arbitrarily many hybridisation
+    events can in principle be reconstructed uniquely from genetic data, as long as
+    no two hybridisations occur too close to one another, greatly widening the class
+    of networks for which inference methods can be guaranteed to find the right answer.
+  abstract: 'Phylogenetic networks are increasingly used to represent evolutionary
+    histories with reticulation events: hybridization, introgression and other events
+    where lineages merge. A prerequisite for reliable network inference is identifiability:
+    different networks must give rise to different distributions of the data. Without
+    identifiability, no method can be guaranteed to reconstruct the right network,
+    even from perfect data. Here we show that, under several popular models, identifiability
+    holds for a much larger class than previously known, which may contain arbitrarily
+    many reticulations in complex arrangements. The main condition is that reticulation
+    events are not too close: at least two lineages must branch off between any pair
+    of nearby reticulation events. As we demonstrate, this alone is not enough: reticulation
+    events must also be interpretable as merging co-existing populations. These local
+    conditions suffice for identifiability, although, depending on the data and model,
+    small cycles may have to be left unoriented. Specifically, we prove that binary,
+    semi-directed networks satisfying these conditions are identifiable from quartet
+    concordance factors of gene trees, both when gene trees are displayed by the network
+    and when they arise under the network multispecies coalescent model, which also
+    accounts for incomplete lineage sorting, as well as from site pattern frequencies
+    under the Jukes-Cantor and Kimura two-parameter models. Our proofs rely on showing
+    that such networks are determined by their displayed quartets, and so provide
+    a theoretical foundation for statistically consistent, quartet-based network inference
+    without restrictions on the global shape of the network.'
+  bibtex: |
+    @misc{holtgrefe2026reliable,
+      author = {Holtgrefe, Niels and Frohn, Martin and van Iersel, Leo and Kelk, Steven},
+      title = {{On the reliable inference of evolutionary histories without near reticulations}},
+      year = {2026},
+      publisher = {bioRxiv},
+      doi = {10.64898/2026.12.03.771203},
+      url = {https://doi.org/10.64898/2026.12.03.771203}
+    }
