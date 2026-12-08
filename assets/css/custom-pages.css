@@ -214,9 +214,8 @@
 }
 
 /* About page: the theme gives every h2 a 2em top margin, which leaves a gap
-   after the paragraph each of these headings follows directly. */
-.page__content h2.upcoming-title,
-.page__content h2.preprints-title {
+   after the opening paragraph; this heading follows it directly. */
+.page__content h2.upcoming-title {
   margin-top: 0.5em;
 }
 

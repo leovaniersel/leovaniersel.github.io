@@ -23,16 +23,6 @@ workshops:
     start: "2027-09-19"
     image: "https://www.dagstuhl.de/_Resources/Static/Packages/Dagstuhl.Site/Frontend/images/LZI-Logo.jpg?bust=b988b355"
 
-  - title: "Shaping the Future of Mathematics with AI"
-    category: ai-math
-    date: "December 4, 2026"
-    year: 2026
-    location: "CWI, Amsterdam"
-    url: "https://ai4math.nl/"
-    upcoming: true
-    start: "2026-12-04"
-    image: "/assets/images/sidebar/aim_logo.png"
-
   - title: "Uniting Phylogenetic Network Research"
     category: phylogenetics
     date: "June 29 – July 3, 2026"
@@ -40,6 +30,14 @@ workshops:
     location: "Lorentz Center, Leiden"
     url: "https://www.lorentzcenter.nl/uniting-phylogenetic-network-research.html"
     image: "/assets/images/sidebar/poster_lorentz_2026.jpeg"
+
+  - title: "Shaping the Future of Mathematics with AI"
+    category: ai-math
+    date: "December 4, 2026"
+    year: 2026
+    location: "CWI, Amsterdam"
+    url: "https://ai4math.nl/"
+    image: "/assets/images/sidebar/aim_logo.png"
 
   - title: "Theory, Methods, and Applications of Quantitative Phylogenomics"
     category: phylogenetics
