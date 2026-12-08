@@ -60,4 +60,20 @@ workshops page.
   Also see our blog <a href="http://phylonetworks.blogspot.com/">The Genealogical World of Phylogenetic Networks</a>.
 </p>
 
+{%- comment -%}
+The three most recent preprints from _data/pubs.yml, newest first, in the same
+card style as the Publications page. Nothing needs maintaining here: adding a
+preprint to pubs.yml pushes the oldest one out of this list. Change the number
+in the `slice` below to show more or fewer.
+{%- endcomment -%}
+{% assign preprints = site.data.pubs | where: "type", "preprint" | sort: "release-date" | reverse %}
+{% assign recent_preprints = preprints | slice: 0, 3 %}
+{% if recent_preprints.size > 0 %}
+<h2 class="preprints-title">New preprints</h2>
+{% for pub in recent_preprints %}
+  {% include pub_entry.html pub=pub pubnum="&bull;" %}
+{% endfor %}
+{% endif %}
+
 <link rel="stylesheet" href="{{ '/assets/css/custom-pages.css' | relative_url }}">
+<script src="{{ '/assets/js/custom-pages.js' | relative_url }}"></script>
